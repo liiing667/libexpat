@@ -1054,6 +1054,32 @@ START_TEST(test_xmldecl_missing_attr) {
 }
 END_TEST
 
+/* A parser that is prepared for reuse (for example on a kept-alive
+   connection) must not carry the XML declaration state of the previous
+   document over into the next one: an empty version stays malformed after
+   the parser has been reset, and a rejected declaration does not poison the
+   document that follows it. */
+START_TEST(test_xmldecl_empty_version_after_reset) {
+  const char *const good = "<?xml version='1.0'?>\n<doc/>";
+  const char *const empty = "<?xml version=''?>\n<doc/>";
+  XML_Parser parser = XML_ParserCreate(NULL);
+
+  assert_true(XML_Parse(parser, good, (int)strlen(good), XML_TRUE)
+              == XML_STATUS_OK);
+
+  XML_ParserReset(parser, NULL);
+  assert_true(XML_Parse(parser, empty, (int)strlen(empty), XML_TRUE)
+              == XML_STATUS_ERROR);
+  assert_true(XML_GetErrorCode(parser) == XML_ERROR_XML_DECL);
+
+  XML_ParserReset(parser, NULL);
+  assert_true(XML_Parse(parser, good, (int)strlen(good), XML_TRUE)
+              == XML_STATUS_OK);
+
+  XML_ParserFree(parser);
+}
+END_TEST
+
 START_TEST(test_xmldecl_missing_value) {
   expect_failure("<?xml version='1.0' encoding='us-ascii' standalone?>\n"
                  "<doc/>",
@@ -7545,6 +7571,7 @@ END_TEST
 void
 make_basic_test_case(Suite *s) {
   TCase *tc_basic = tcase_create("basic tests");
+  tcase_add_test(tc_basic, test_xmldecl_empty_version_after_reset);
 
   suite_add_tcase(s, tc_basic);
   tcase_add_checked_fixture(tc_basic, basic_setup, basic_teardown);

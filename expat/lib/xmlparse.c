@@ -5359,6 +5359,17 @@ processXmlDecl(XML_Parser parser, int isGeneralTextEntity, const char *s,
     else
       return XML_ERROR_XML_DECL;
   }
+  /* Defense in depth: a version declaration with an empty value is
+     malformed because VersionNum requires at least one character.  Reject
+     it here as well so that it can never reach the application handlers or
+     influence the parse of a later document that reuses this parser
+     instance. */
+  if (version != NULL
+      && versionend - version
+             <= (ptrdiff_t)parser->m_encoding->minBytesPerChar) {
+    parser->m_eventPtr = version;
+    return isGeneralTextEntity ? XML_ERROR_TEXT_DECL : XML_ERROR_XML_DECL;
+  }
   if (! isGeneralTextEntity && standalone == 1) {
     parser->m_dtd->standalone = XML_TRUE;
 #ifdef XML_DTD
