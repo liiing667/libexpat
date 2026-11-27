@@ -2009,10 +2009,18 @@ forbidden_calls_character_handler(void *userData, const XML_Char *s, int len) {
 
   assert_true(XML_GetBuffer(parser, 123) == NULL); // i.e. rejected
 
+  assert_true(XML_GetBuffer64(parser, 123) == NULL); // i.e. rejected
+
   assert_true(XML_Parse(parser, "", 0, /*isFinal=*/XML_FALSE)
               == XML_STATUS_ERROR); // i.e. rejected
 
+  assert_true(XML_Parse64(parser, "", 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR); // i.e. rejected
+
   assert_true(XML_ParseBuffer(parser, 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR); // i.e. rejected
+
+  assert_true(XML_ParseBuffer64(parser, 0, /*isFinal=*/XML_FALSE)
               == XML_STATUS_ERROR); // i.e. rejected
 
   XML_ParserFree(parser); // rejected
@@ -2045,4 +2053,48 @@ suspend_then_resume_character_handler(void *userData, const XML_Char *s,
 
   // Resuming the parser from inside a handler must be rejected.
   assert_true(XML_ResumeParser(data->parser) == XML_STATUS_ERROR);
+}
+
+void XMLCALL
+suspend_resume_chunked_character_handler(void *userData, const XML_Char *s,
+                                         int len) {
+  UNUSED_P(s);
+  UNUSED_P(len);
+  ReentrantChunkedData *const data = (ReentrantChunkedData *)userData;
+
+  data->callCount++;
+  if (data->callCount > 1) {
+    // Reached only if one of the re-entrant calls below was not rejected and
+    // drove the parser re-entrantly, i.e. the guard under test is missing.
+    return;
+  }
+
+  // Every public entry point that drives the parser or grows its internal
+  // buffer has to reject the re-entrant call, so that the buffer pointers of
+  // the outer, resumable parse stay intact.
+  assert_true(XML_GetBuffer(data->parser, 16) == NULL);
+  assert_true(XML_GetBuffer64(data->parser, 16) == NULL);
+
+  assert_true(XML_Parse(data->parser, "", 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR);
+  assert_true(XML_Parse64(data->parser, "", 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR);
+
+  assert_true(XML_ParseBuffer(data->parser, 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR);
+  assert_true(XML_ParseBuffer64(data->parser, 0, /*isFinal=*/XML_FALSE)
+              == XML_STATUS_ERROR);
+
+  // The parser is not suspended at this point, so XML_ResumeParser must
+  // reject the call rather than run callProcessor re-entrantly.
+  assert_true(XML_ResumeParser(data->parser) == XML_STATUS_ERROR);
+
+  // Rejecting these calls must not fabricate an error code.
+  assert_true(XML_GetErrorCode(data->parser) == XML_ERROR_NONE);
+
+  // Regular, non-re-entrant suspend/resume must keep working: suspend from
+  // inside the handler and resume from the top level after XML_ParseBuffer
+  // has returned XML_STATUS_SUSPENDED.
+  assert_true(XML_StopParser(data->parser, /*resumable=*/XML_TRUE)
+              == XML_STATUS_OK);
 }

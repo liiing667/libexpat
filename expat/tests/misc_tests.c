@@ -1020,6 +1020,52 @@ START_TEST(test_misc_resume_parser_forbidden_from_handler) {
 }
 END_TEST
 
+// Regression test for buffer state being overwritten when a handler re-enters
+// the same parser during resumable (chunked) XML_GetBuffer/XML_ParseBuffer
+// parsing.  All re-entrant entry points must be rejected while regular
+// suspend/resume keeps working from the top level.
+START_TEST(test_misc_reentrant_parse_rejected_without_breaking_resume) {
+  const char *const chunks[] = {"<doc>", "Hello", " world", "!</doc>"};
+
+  XML_Parser parser = XML_ParserCreate(NULL);
+  ReentrantChunkedData data = {parser, 0};
+  XML_SetUserData(parser, &data);
+  XML_SetCharacterDataHandler(parser,
+                              suspend_resume_chunked_character_handler);
+
+  int suspendCount = 0;
+  for (size_t i = 0; i < sizeof(chunks) / sizeof(chunks[0]); i++) {
+    const size_t chunkLen = strlen(chunks[i]);
+    char *const buffer = XML_GetBuffer(parser, chunkLen);
+    assert_true(buffer != NULL);
+    memcpy(buffer, chunks[i], chunkLen);
+
+    const XML_Bool isFinal
+        = (i == sizeof(chunks) / sizeof(chunks[0]) - 1) ? XML_TRUE
+                                                         : XML_FALSE;
+    enum XML_Status status
+        = XML_ParseBuffer(parser, (int)chunkLen, /*isFinal=*/isFinal);
+
+    while (status == XML_STATUS_SUSPENDED) {
+      suspendCount++;
+      status = XML_ResumeParser(parser);
+    }
+
+    assert_true(status == XML_STATUS_OK);
+    assert_true(XML_GetErrorCode(parser) == XML_ERROR_NONE);
+  }
+
+  assert_true(suspendCount > 0);
+  assert_true(data.callCount > 0);
+
+  XML_ParsingStatus parsingStatus;
+  XML_GetParsingStatus(parser, &parsingStatus);
+  assert_true(parsingStatus.parsing == XML_FINISHED);
+
+  XML_ParserFree(parser);
+}
+END_TEST
+
 typedef struct {
   XML_Parser parser;
   int converterCallCount;
@@ -1509,6 +1555,8 @@ make_miscellaneous_test_case(Suite *s) {
   tcase_add_test(tc_misc, test_misc_no_infinite_loop_issue_1161);
   tcase_add_test(tc_misc, test_misc_calls_forbidden_from_handlers);
   tcase_add_test(tc_misc, test_misc_resume_parser_forbidden_from_handler);
+  tcase_add_test(tc_misc,
+                 test_misc_reentrant_parse_rejected_without_breaking_resume);
   tcase_add_test(tc_misc, test_misc_unknown_encoding_callbacks_protected);
   tcase_add_test(tc_misc,
                  test_misc_unknown_encoding_release_getter_parser_free);

@@ -625,4 +625,13 @@ extern void XMLCALL suspend_then_resume_character_handler(void *userData,
                                                           const XML_Char *s,
                                                           int len);
 
+typedef struct {
+  XML_Parser parser;
+  int callCount;
+} ReentrantChunkedData;
+
+extern void XMLCALL
+suspend_resume_chunked_character_handler(void *userData, const XML_Char *s,
+                                         int len);
+
 #endif /* XML_HANDLERS_H */
