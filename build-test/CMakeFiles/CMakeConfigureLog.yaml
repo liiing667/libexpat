@@ -1,0 +1,2373 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/toolchains/sbin/"
+      - "/home/liiing/.local/toolchains/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/uname"
+      - "/home/liiing/.local/toolchains/sbin/uname"
+      - "/home/liiing/.local/toolchains/uname"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/uname"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/uname"
+      - "/home/liiing/.local/bin/uname"
+      - "/home/liiing/.local/toolchains/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:44 (project)"
+    message: |
+      The system is: Linux - 6.18.33.2-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/toolchains/sbin/"
+      - "/home/liiing/.local/toolchains/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/home/liiing/.local/toolchains/bin/gmake"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "/home/liiing/.local/toolchains/bin/gcc"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/toolchains/sbin/"
+      - "/home/liiing/.local/toolchains/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/home/liiing/.local/toolchains/bin/gcc"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/"
+    found: "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:44 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/liiing/.local/toolchains/bin/gcc 
+      Build flags: -fsanitize=address,undefined;-fno-omit-frame-pointer;-g;-O1
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/4.5.1/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/ar"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/ar"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/ar"
+      - "/home/liiing/.local/bin/ar"
+      - "/usr/local/sbin/ar"
+      - "/usr/local/bin/ar"
+      - "/usr/sbin/ar"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/ranlib"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/ranlib"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/ranlib"
+      - "/home/liiing/.local/bin/ranlib"
+      - "/usr/local/sbin/ranlib"
+      - "/usr/local/bin/ranlib"
+      - "/usr/sbin/ranlib"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/strip"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/strip"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/strip"
+      - "/home/liiing/.local/bin/strip"
+      - "/usr/local/sbin/strip"
+      - "/usr/local/bin/strip"
+      - "/usr/sbin/strip"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/ld"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/ld"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/ld"
+      - "/home/liiing/.local/bin/ld"
+      - "/usr/local/sbin/ld"
+      - "/usr/local/bin/ld"
+      - "/usr/sbin/ld"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/nm"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/nm"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/nm"
+      - "/home/liiing/.local/bin/nm"
+      - "/usr/local/sbin/nm"
+      - "/usr/local/bin/nm"
+      - "/usr/sbin/nm"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/objdump"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/objdump"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/objdump"
+      - "/home/liiing/.local/bin/objdump"
+      - "/usr/local/sbin/objdump"
+      - "/usr/local/bin/objdump"
+      - "/usr/sbin/objdump"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/objcopy"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/objcopy"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/objcopy"
+      - "/home/liiing/.local/bin/objcopy"
+      - "/usr/local/sbin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/usr/sbin/objcopy"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/readelf"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/readelf"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/readelf"
+      - "/home/liiing/.local/bin/readelf"
+      - "/usr/local/sbin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/usr/sbin/readelf"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/dlltool"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/dlltool"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/dlltool"
+      - "/home/liiing/.local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/snap/bin/dlltool"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/addr2line"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/addr2line"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/addr2line"
+      - "/home/liiing/.local/bin/addr2line"
+      - "/usr/local/sbin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/usr/sbin/addr2line"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/tapi"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/tapi"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/tapi"
+      - "/home/liiing/.local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/usr/bin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/snap/bin/tapi"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/gcc-ar-16.2"
+      - "/home/liiing/.local/toolchains/bin/gcc-ar-16"
+      - "/home/liiing/.local/toolchains/bin/gcc-ar16"
+      - "/home/liiing/.local/toolchains/bin/gcc-ar"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ar-16.2"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ar-16"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ar16"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ar"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ar-16.2"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ar-16"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ar16"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ar"
+      - "/home/liiing/.local/bin/gcc-ar-16.2"
+      - "/home/liiing/.local/bin/gcc-ar-16"
+      - "/home/liiing/.local/bin/gcc-ar16"
+      - "/home/liiing/.local/bin/gcc-ar"
+      - "/usr/local/sbin/gcc-ar-16.2"
+      - "/usr/local/sbin/gcc-ar-16"
+      - "/usr/local/sbin/gcc-ar16"
+      - "/usr/local/sbin/gcc-ar"
+      - "/usr/local/bin/gcc-ar-16.2"
+      - "/usr/local/bin/gcc-ar-16"
+      - "/usr/local/bin/gcc-ar16"
+      - "/usr/local/bin/gcc-ar"
+      - "/usr/sbin/gcc-ar-16.2"
+      - "/usr/sbin/gcc-ar-16"
+      - "/usr/sbin/gcc-ar16"
+      - "/usr/sbin/gcc-ar"
+      - "/usr/bin/gcc-ar-16.2"
+      - "/usr/bin/gcc-ar-16"
+      - "/usr/bin/gcc-ar16"
+      - "/usr/bin/gcc-ar"
+      - "/sbin/gcc-ar-16.2"
+      - "/sbin/gcc-ar-16"
+      - "/sbin/gcc-ar16"
+      - "/sbin/gcc-ar"
+      - "/bin/gcc-ar-16.2"
+      - "/bin/gcc-ar-16"
+      - "/bin/gcc-ar16"
+      - "/bin/gcc-ar"
+      - "/snap/bin/gcc-ar-16.2"
+      - "/snap/bin/gcc-ar-16"
+      - "/snap/bin/gcc-ar16"
+      - "/snap/bin/gcc-ar"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "CMakeLists.txt:44 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/gcc-ranlib-16.2"
+      - "/home/liiing/.local/toolchains/bin/gcc-ranlib-16"
+      - "/home/liiing/.local/toolchains/bin/gcc-ranlib16"
+      - "/home/liiing/.local/toolchains/bin/gcc-ranlib"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ranlib-16.2"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ranlib-16"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ranlib16"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/gcc-ranlib"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ranlib-16.2"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ranlib-16"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ranlib16"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/gcc-ranlib"
+      - "/home/liiing/.local/bin/gcc-ranlib-16.2"
+      - "/home/liiing/.local/bin/gcc-ranlib-16"
+      - "/home/liiing/.local/bin/gcc-ranlib16"
+      - "/home/liiing/.local/bin/gcc-ranlib"
+      - "/usr/local/sbin/gcc-ranlib-16.2"
+      - "/usr/local/sbin/gcc-ranlib-16"
+      - "/usr/local/sbin/gcc-ranlib16"
+      - "/usr/local/sbin/gcc-ranlib"
+      - "/usr/local/bin/gcc-ranlib-16.2"
+      - "/usr/local/bin/gcc-ranlib-16"
+      - "/usr/local/bin/gcc-ranlib16"
+      - "/usr/local/bin/gcc-ranlib"
+      - "/usr/sbin/gcc-ranlib-16.2"
+      - "/usr/sbin/gcc-ranlib-16"
+      - "/usr/sbin/gcc-ranlib16"
+      - "/usr/sbin/gcc-ranlib"
+      - "/usr/bin/gcc-ranlib-16.2"
+      - "/usr/bin/gcc-ranlib-16"
+      - "/usr/bin/gcc-ranlib16"
+      - "/usr/bin/gcc-ranlib"
+      - "/sbin/gcc-ranlib-16.2"
+      - "/sbin/gcc-ranlib-16"
+      - "/sbin/gcc-ranlib16"
+      - "/sbin/gcc-ranlib"
+      - "/bin/gcc-ranlib-16.2"
+      - "/bin/gcc-ranlib-16"
+      - "/bin/gcc-ranlib16"
+      - "/bin/gcc-ranlib"
+      - "/snap/bin/gcc-ranlib-16.2"
+      - "/snap/bin/gcc-ranlib-16"
+      - "/snap/bin/gcc-ranlib16"
+      - "/snap/bin/gcc-ranlib"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:44 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_8ce1c/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_8ce1c.dir/build.make CMakeFiles/cmTC_8ce1c.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW'
+        Building C object CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1    -v -o CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -c /home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeCCompilerABI.c
+        Reading specs from /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/liiing/.local/toolchains/bin/gcc
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 16.2.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (conda-forge gcc 16.2.0-7) 
+        COLLECT_GCC_OPTIONS='-fsanitize=address,undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/'
+         /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/cc1 -quiet -v -imultiarch x86_64-linux-gnu -iprefix /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/ -isysroot /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot /home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_8ce1c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -g -O1 -version -fsanitize=address,undefined -fno-omit-frame-pointer -o /tmp/cc9Lr3BE.s
+        GNU C23 (conda-forge gcc 16.2.0-7) version 16.2.0 (x86_64-conda-linux-gnu)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring duplicate directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed/x86_64-linux-gnu"
+        ignoring duplicate directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/include"
+        ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include
+         /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed
+         /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include
+        End of search list.
+        Compiler executable checksum: 7d8ac7c531e56833463825d803f5ffbc
+        COLLECT_GCC_OPTIONS='-fsanitize=address,undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/'
+         /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/as -v --gdwarf-5 --64 -o CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o /tmp/cc9Lr3BE.s
+        GNU assembler version 2.46.1 (x86_64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1
+        COMPILER_PATH=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../libexec/gcc/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../lib/gcc/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-fsanitize=address,undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_8ce1c
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ce1c.dir/link.txt --verbose=1
+        Reading specs from /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/specs
+        could not find specs file conda.specs
+        COLLECT_GCC=/home/liiing/.local/toolchains/bin/gcc
+        COLLECT_LTO_WRAPPER=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper
+        Target: x86_64-conda-linux-gnu
+        Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c,c++,fortran,objc,obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 16.2.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (conda-forge gcc 16.2.0-7) 
+        COMPILER_PATH=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../libexec/gcc/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/
+        LIBRARY_PATH=/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../lib/gcc/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/
+        COLLECT_GCC_OPTIONS='-fsanitize=address,undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-fsanitize=address,undefined' '-v' '-o' 'cmTC_8ce1c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ce1c.'
+         /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/collect2 -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib
+        collect2 version 16.2.0
+        /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib
+        GNU ld (GNU Binutils) 2.46.1
+        COLLECT_GCC_OPTIONS='-fsanitize=address,undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-fsanitize=address,undefined' '-v' '-o' 'cmTC_8ce1c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ce1c.'
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined -v -Wl,-v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -o cmTC_8ce1c
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:44 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include]
+          add: [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed]
+          add: [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include]
+        collapse include dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed]
+        collapse include dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/include]
+        implicit include dirs: [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include;/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:44 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_8ce1c/fast]
+        ignore line: [/home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_8ce1c.dir/build.make CMakeFiles/cmTC_8ce1c.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j7nIWW']
+        ignore line: [Building C object CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/home/liiing/.local/toolchains/bin/gcc   -fsanitize=address undefined -fno-omit-frame-pointer -g -O1    -v -o CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -c /home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeCCompilerABI.c]
+        ignore line: [Reading specs from /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/liiing/.local/toolchains/bin/gcc]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 16.2.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (conda-forge gcc 16.2.0-7) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fsanitize=address undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/']
+        ignore line: [ /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/cc1 -quiet -v -imultiarch x86_64-linux-gnu -iprefix /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/ -isysroot /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot /home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_8ce1c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -g -O1 -version -fsanitize=address undefined -fno-omit-frame-pointer -o /tmp/cc9Lr3BE.s]
+        ignore line: [GNU C23 (conda-forge gcc 16.2.0-7) version 16.2.0 (x86_64-conda-linux-gnu)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../lib/gcc/../../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/include"]
+        ignore line: [ignoring nonexistent directory "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include/x86_64-linux-gnu"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include]
+        ignore line: [ /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/include-fixed]
+        ignore line: [ /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 7d8ac7c531e56833463825d803f5ffbc]
+        ignore line: [COLLECT_GCC_OPTIONS='-fsanitize=address undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/']
+        ignore line: [ /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/as -v --gdwarf-5 --64 -o CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o /tmp/cc9Lr3BE.s]
+        ignore line: [GNU assembler version 2.46.1 (x86_64-conda-linux-gnu) using BFD version (GNU Binutils) 2.46.1]
+        ignore line: [COMPILER_PATH=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../libexec/gcc/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../lib/gcc/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fsanitize=address undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-v' '-o' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_8ce1c]
+        ignore line: [/home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ce1c.dir/link.txt --verbose=1]
+        ignore line: [Reading specs from /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/specs]
+        ignore line: [could not find specs file conda.specs]
+        ignore line: [COLLECT_GCC=/home/liiing/.local/toolchains/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper]
+        ignore line: [Target: x86_64-conda-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho --with-slibdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --libdir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib --mandir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/share/man --build=x86_64-conda-linux-gnu --host=x86_64-conda-linux-gnu --target=x86_64-conda-linux-gnu --enable-languages=c c++ fortran objc obj-c++ --enable-libgomp --disable-libssp --enable-libquadmath --enable-libquadmath-support --disable-nls --disable-bootstrap --disable-multilib --enable-multiarch --enable-long-long --without-zstd --with-native-system-header-dir=/usr/include --with-gxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/include/c++ --with-gxx-libcxx-include-dir=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../include/c++/v1 --with-pkgversion='conda-forge gcc 16.2.0-7' --with-bugurl=https://github.com/conda-forge/ctng-compilers-feedstock/issues/new/choose --enable-libsanitizer --enable-default-pie --enable-threads=posix --enable-__cxa_atexit --with-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho/x86_64-conda-linux-gnu/sysroot --with-build-sysroot=/home/conda/feedstock_root/build_artifacts/gcc_compilers_1790300741325/_build_env/x86_64-conda-linux-gnu/sysroot --enable-plugin --enable-lto]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (conda-forge gcc 16.2.0-7) ]
+        ignore line: [COMPILER_PATH=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../libexec/gcc/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/bin/]
+        ignore line: [LIBRARY_PATH=/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/:/home/liiing/.local/toolchains/bin/../lib/gcc/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib/:/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/:/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fsanitize=address undefined' '-fno-omit-frame-pointer' '-g' '-O1' '-fsanitize=address undefined' '-v' '-o' 'cmTC_8ce1c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8ce1c.']
+        link line: [ /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/collect2 -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib]
+          arg [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccPeJXr6.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
+          arg [--sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_8ce1c] ==> skip value of -o
+          arg [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o] ==> obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o]
+          arg [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o] ==> obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o]
+          arg [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o] ==> obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o]
+          arg [-L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0] ==> dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0]
+          arg [-L/home/liiing/.local/toolchains/bin/../lib/gcc] ==> dir [/home/liiing/.local/toolchains/bin/../lib/gcc]
+          arg [-L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64] ==> dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64]
+          arg [-L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64] ==> dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64]
+          arg [-L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib] ==> dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib]
+          arg [-L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../..] ==> dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../..]
+          arg [-L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib] ==> dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib]
+          arg [-L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib] ==> dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib]
+          arg [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o] ==> obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o]
+          arg [-lasan] ==> lib [asan]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lubsan] ==> lib [ubsan]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
+          arg [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o] ==> obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o]
+          arg [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o] ==> obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o]
+          arg [-rpath] ==> ignore
+          arg [/home/liiing/.local/toolchains/lib] ==> ignore
+        ignore line: [collect2 version 16.2.0]
+        link line: [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib] ==> linker [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld]
+        link line: [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld -plugin /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPeJXr6.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --sysroot=/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_8ce1c /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0 -L/home/liiing/.local/toolchains/bin/../lib/gcc -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64 -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib -L/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../.. -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib -L/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o -lasan -v CMakeFiles/cmTC_8ce1c.dir/CMakeCCompilerABI.c.o -lubsan -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o /home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o -rpath /home/liiing/.local/toolchains/lib]
+        linker tool for 'C': /home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld -m;elf_x86_64
+        collapse obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/Scrt1.o] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/Scrt1.o]
+        collapse obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crti.o] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/crti.o]
+        collapse obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o]
+        collapse obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o]
+        collapse obj [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o]
+        collapse obj [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64/crtn.o] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/crtn.o]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0] ==> [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../lib/gcc] ==> [/home/liiing/.local/toolchains/lib/gcc]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib/../lib64] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib/../lib64] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/lib64]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../../../x86_64-conda-linux-gnu/lib] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/lib]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../lib/gcc/x86_64-conda-linux-gnu/16.2.0/../../..] ==> [/home/liiing/.local/toolchains/lib]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/lib] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib]
+        collapse library dir [/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr/lib] ==> [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/lib]
+        implicit libs: [asan;ubsan;gcc;gcc_s_asneeded;atomic_asneeded;c;gcc;gcc_s_asneeded]
+        implicit objs: [/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/Scrt1.o;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/crti.o;/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtbeginS.o;/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/libasan_preinit.o;/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0/crtendS.o;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64/crtn.o]
+        implicit dirs: [/home/liiing/.local/toolchains/lib/gcc/x86_64-conda-linux-gnu/16.2.0;/home/liiing/.local/toolchains/lib/gcc;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib64;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/lib64;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/lib;/home/liiing/.local/toolchains/lib;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/lib;/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:44 (project)"
+    message: |
+      Running the C compiler's linker: "/home/liiing/.local/toolchains/bin/../libexec/gcc/x86_64-conda-linux-gnu/16.2.0/ld" "-v"
+      GNU ld (GNU Binutils) 2.46.1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:74 (find_program)"
+    mode: "program"
+    variable: "DOCBOOK_TO_MAN"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "docbook2x-man"
+      - "db2x_docbook2man"
+      - "docbook2man"
+      - "docbook-to-man"
+    candidate_directories:
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/home/liiing/.local/toolchains/sbin/"
+      - "/home/liiing/.local/toolchains/"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/"
+      - "/home/liiing/.local/bin/"
+      - "/home/liiing/.local/toolchains/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/bin/"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/sbin/"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/liiing/.local/toolchains/bin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/sbin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/docbook2x-man"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/docbook2x-man"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/docbook2x-man"
+      - "/home/liiing/.local/bin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/bin/docbook2x-man"
+      - "/usr/local/sbin/docbook2x-man"
+      - "/usr/local/bin/docbook2x-man"
+      - "/usr/sbin/docbook2x-man"
+      - "/usr/bin/docbook2x-man"
+      - "/sbin/docbook2x-man"
+      - "/bin/docbook2x-man"
+      - "/snap/bin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/bin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/sbin/docbook2x-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/docbook2x-man"
+      - "/usr/local/bin/docbook2x-man"
+      - "/usr/local/sbin/docbook2x-man"
+      - "/usr/local/docbook2x-man"
+      - "/usr/bin/docbook2x-man"
+      - "/usr/sbin/docbook2x-man"
+      - "/usr/docbook2x-man"
+      - "/bin/docbook2x-man"
+      - "/sbin/docbook2x-man"
+      - "/usr/X11R6/bin/docbook2x-man"
+      - "/usr/X11R6/sbin/docbook2x-man"
+      - "/usr/X11R6/docbook2x-man"
+      - "/usr/pkg/bin/docbook2x-man"
+      - "/usr/pkg/sbin/docbook2x-man"
+      - "/usr/pkg/docbook2x-man"
+      - "/opt/bin/docbook2x-man"
+      - "/opt/sbin/docbook2x-man"
+      - "/opt/docbook2x-man"
+      - "/home/liiing/.local/toolchains/bin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/sbin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/db2x_docbook2man"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/db2x_docbook2man"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/db2x_docbook2man"
+      - "/home/liiing/.local/bin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/bin/db2x_docbook2man"
+      - "/usr/local/sbin/db2x_docbook2man"
+      - "/usr/local/bin/db2x_docbook2man"
+      - "/usr/sbin/db2x_docbook2man"
+      - "/usr/bin/db2x_docbook2man"
+      - "/sbin/db2x_docbook2man"
+      - "/bin/db2x_docbook2man"
+      - "/snap/bin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/bin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/sbin/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/db2x_docbook2man"
+      - "/usr/local/bin/db2x_docbook2man"
+      - "/usr/local/sbin/db2x_docbook2man"
+      - "/usr/local/db2x_docbook2man"
+      - "/usr/bin/db2x_docbook2man"
+      - "/usr/sbin/db2x_docbook2man"
+      - "/usr/db2x_docbook2man"
+      - "/bin/db2x_docbook2man"
+      - "/sbin/db2x_docbook2man"
+      - "/usr/X11R6/bin/db2x_docbook2man"
+      - "/usr/X11R6/sbin/db2x_docbook2man"
+      - "/usr/X11R6/db2x_docbook2man"
+      - "/usr/pkg/bin/db2x_docbook2man"
+      - "/usr/pkg/sbin/db2x_docbook2man"
+      - "/usr/pkg/db2x_docbook2man"
+      - "/opt/bin/db2x_docbook2man"
+      - "/opt/sbin/db2x_docbook2man"
+      - "/opt/db2x_docbook2man"
+      - "/home/liiing/.local/toolchains/bin/docbook2man"
+      - "/home/liiing/.local/toolchains/sbin/docbook2man"
+      - "/home/liiing/.local/toolchains/docbook2man"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/docbook2man"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/docbook2man"
+      - "/home/liiing/.local/bin/docbook2man"
+      - "/home/liiing/.local/toolchains/bin/docbook2man"
+      - "/usr/local/sbin/docbook2man"
+      - "/usr/local/bin/docbook2man"
+      - "/usr/sbin/docbook2man"
+      - "/usr/bin/docbook2man"
+      - "/sbin/docbook2man"
+      - "/bin/docbook2man"
+      - "/snap/bin/docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/bin/docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/sbin/docbook2man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/docbook2man"
+      - "/usr/local/bin/docbook2man"
+      - "/usr/local/sbin/docbook2man"
+      - "/usr/local/docbook2man"
+      - "/usr/bin/docbook2man"
+      - "/usr/sbin/docbook2man"
+      - "/usr/docbook2man"
+      - "/bin/docbook2man"
+      - "/sbin/docbook2man"
+      - "/usr/X11R6/bin/docbook2man"
+      - "/usr/X11R6/sbin/docbook2man"
+      - "/usr/X11R6/docbook2man"
+      - "/usr/pkg/bin/docbook2man"
+      - "/usr/pkg/sbin/docbook2man"
+      - "/usr/pkg/docbook2man"
+      - "/opt/bin/docbook2man"
+      - "/opt/sbin/docbook2man"
+      - "/opt/docbook2man"
+      - "/home/liiing/.local/toolchains/bin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/sbin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/docbook-to-man"
+      - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path/docbook-to-man"
+      - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f/docbook-to-man"
+      - "/home/liiing/.local/bin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/bin/docbook-to-man"
+      - "/usr/local/sbin/docbook-to-man"
+      - "/usr/local/bin/docbook-to-man"
+      - "/usr/sbin/docbook-to-man"
+      - "/usr/bin/docbook-to-man"
+      - "/sbin/docbook-to-man"
+      - "/bin/docbook-to-man"
+      - "/snap/bin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/bin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/sbin/docbook-to-man"
+      - "/home/liiing/.local/toolchains/x86_64-conda-linux-gnu/sysroot/usr/docbook-to-man"
+      - "/usr/local/bin/docbook-to-man"
+      - "/usr/local/sbin/docbook-to-man"
+      - "/usr/local/docbook-to-man"
+      - "/usr/bin/docbook-to-man"
+      - "/usr/sbin/docbook-to-man"
+      - "/usr/docbook-to-man"
+      - "/bin/docbook-to-man"
+      - "/sbin/docbook-to-man"
+      - "/usr/X11R6/bin/docbook-to-man"
+      - "/usr/X11R6/sbin/docbook-to-man"
+      - "/usr/X11R6/docbook-to-man"
+      - "/usr/pkg/bin/docbook-to-man"
+      - "/usr/pkg/sbin/docbook-to-man"
+      - "/usr/pkg/docbook-to-man"
+      - "/opt/bin/docbook-to-man"
+      - "/opt/sbin/docbook-to-man"
+      - "/opt/docbook-to-man"
+    found: false
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/home/liiing/.local/toolchains"
+      ENV{PATH}:
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.codex-relay-home-m81nqfpi/.codex-cli/tmp/arg0-linux/codex-arg02K2g8f"
+        - "/home/liiing/.local/lib/codex-0.171.0/package/vendor/x86_64-unknown-linux-musl/codex-path"
+        - "/home/liiing/.local/bin"
+        - "/home/liiing/.local/toolchains/bin"
+        - "/home/liiing/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/home/liiing/.local/toolchains/bin/../x86_64-conda-linux-gnu/sysroot/usr"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/liiing/.local/toolchains"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:9 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for dlfcn.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_DLFCN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_5c6dc/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_5c6dc.dir/build.make CMakeFiles/cmTC_5c6dc.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq'
+        Building C object CMakeFiles/cmTC_5c6dc.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_5c6dc.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq/CheckIncludeFile.c
+        Linking C executable cmTC_5c6dc
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c6dc.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_5c6dc.dir/CheckIncludeFile.c.o -o cmTC_5c6dc
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KeKsUq'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:10 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for fcntl.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_FCNTL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_014d5/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_014d5.dir/build.make CMakeFiles/cmTC_014d5.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH'
+        Building C object CMakeFiles/cmTC_014d5.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_014d5.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH/CheckIncludeFile.c
+        Linking C executable cmTC_014d5
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_014d5.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_014d5.dir/CheckIncludeFile.c.o -o cmTC_014d5
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-GJ8qnH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:11 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for inttypes.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_535d8/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_535d8.dir/build.make CMakeFiles/cmTC_535d8.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o'
+        Building C object CMakeFiles/cmTC_535d8.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_535d8.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o/CheckIncludeFile.c
+        Linking C executable cmTC_535d8
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_535d8.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_535d8.dir/CheckIncludeFile.c.o -o cmTC_535d8
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KKw27o'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:12 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for memory.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_MEMORY_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_00efe/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_00efe.dir/build.make CMakeFiles/cmTC_00efe.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS'
+        Building C object CMakeFiles/cmTC_00efe.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_00efe.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS/CheckIncludeFile.c
+        Linking C executable cmTC_00efe
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_00efe.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_00efe.dir/CheckIncludeFile.c.o -o cmTC_00efe
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-tFsSlS'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:13 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_cdf5c/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_cdf5c.dir/build.make CMakeFiles/cmTC_cdf5c.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ'
+        Building C object CMakeFiles/cmTC_cdf5c.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_cdf5c.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ/CheckIncludeFile.c
+        Linking C executable cmTC_cdf5c
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cdf5c.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_cdf5c.dir/CheckIncludeFile.c.o -o cmTC_cdf5c
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-izbgFZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:14 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for stdlib.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_STDLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_92199/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_92199.dir/build.make CMakeFiles/cmTC_92199.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo'
+        Building C object CMakeFiles/cmTC_92199.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_92199.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo/CheckIncludeFile.c
+        Linking C executable cmTC_92199
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92199.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_92199.dir/CheckIncludeFile.c.o -o cmTC_92199
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-0qqRuo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:15 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for strings.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_STRINGS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_fc173/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_fc173.dir/build.make CMakeFiles/cmTC_fc173.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69'
+        Building C object CMakeFiles/cmTC_fc173.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_fc173.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69/CheckIncludeFile.c
+        Linking C executable cmTC_fc173
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fc173.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_fc173.dir/CheckIncludeFile.c.o -o cmTC_fc173
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-9DUj69'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:16 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for string.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_STRING_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_bef3f/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_bef3f.dir/build.make CMakeFiles/cmTC_bef3f.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC'
+        Building C object CMakeFiles/cmTC_bef3f.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_bef3f.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC/CheckIncludeFile.c
+        Linking C executable cmTC_bef3f
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bef3f.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_bef3f.dir/CheckIncludeFile.c.o -o cmTC_bef3f
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-FKhToC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:17 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for sys/stat.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_SYS_STAT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_c4503/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_c4503.dir/build.make CMakeFiles/cmTC_c4503.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz'
+        Building C object CMakeFiles/cmTC_c4503.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_c4503.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz/CheckIncludeFile.c
+        Linking C executable cmTC_c4503
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c4503.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_c4503.dir/CheckIncludeFile.c.o -o cmTC_c4503
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-KjIOqz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:18 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_32dda/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_32dda.dir/build.make CMakeFiles/cmTC_32dda.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc'
+        Building C object CMakeFiles/cmTC_32dda.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_32dda.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc/CheckIncludeFile.c
+        Linking C executable cmTC_32dda
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32dda.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_32dda.dir/CheckIncludeFile.c.o -o cmTC_32dda
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-2XCpcc'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "ConfigureChecks.cmake:19 (check_include_file)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for unistd.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_UNISTD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_e21b5/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_e21b5.dir/build.make CMakeFiles/cmTC_e21b5.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i'
+        Building C object CMakeFiles/cmTC_e21b5.dir/CheckIncludeFile.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_e21b5.dir/CheckIncludeFile.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i/CheckIncludeFile.c
+        Linking C executable cmTC_e21b5
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e21b5.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_e21b5.dir/CheckIncludeFile.c.o -o cmTC_e21b5
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-6Z2Q8i'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:171 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:99 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "ConfigureChecks.cmake:21 (check_symbol_exists)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for getpagesize"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_GETPAGESIZE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_faf62/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_faf62.dir/build.make CMakeFiles/cmTC_faf62.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B'
+        Building C object CMakeFiles/cmTC_faf62.dir/CheckSymbolExists.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_faf62.dir/CheckSymbolExists.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B/CheckSymbolExists.c
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B/CheckSymbolExists.c: In function 'main':
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B/CheckSymbolExists.c:8:19: error: 'getpagesize' undeclared (first use in this function)
+            8 |   return ((int*)(&getpagesize))[argc];
+              |                   ^~~~~~~~~~~
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_faf62.dir/build.make:81: CMakeFiles/cmTC_faf62.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-p25I7B'
+        gmake: *** [Makefile:134: cmTC_faf62/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:171 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:99 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "ConfigureChecks.cmake:22 (check_symbol_exists)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for mmap"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_MMAP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_0c4d9/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_0c4d9.dir/build.make CMakeFiles/cmTC_0c4d9.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK'
+        Building C object CMakeFiles/cmTC_0c4d9.dir/CheckSymbolExists.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_0c4d9.dir/CheckSymbolExists.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK/CheckSymbolExists.c
+        Linking C executable cmTC_0c4d9
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0c4d9.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_0c4d9.dir/CheckSymbolExists.c.o -o cmTC_0c4d9
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-mOCmkK'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:171 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckSymbolExists.cmake:99 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "ConfigureChecks.cmake:23 (check_symbol_exists)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for getrandom"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_GETRANDOM"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_672d4/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_672d4.dir/build.make CMakeFiles/cmTC_672d4.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx'
+        Building C object CMakeFiles/cmTC_672d4.dir/CheckSymbolExists.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_672d4.dir/CheckSymbolExists.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx/CheckSymbolExists.c
+        Linking C executable cmTC_672d4
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_672d4.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_672d4.dir/CheckSymbolExists.c.o -o cmTC_672d4
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-RWVHLx'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "ConfigureChecks.cmake:25 (check_c_source_compiles)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test HAVE_ARC4RANDOM_BUF"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_ARC4RANDOM_BUF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_fb9a8/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_fb9a8.dir/build.make CMakeFiles/cmTC_fb9a8.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp'
+        Building C object CMakeFiles/cmTC_fb9a8.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DHAVE_ARC4RANDOM_BUF  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_fb9a8.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp/src.c
+        Linking C executable cmTC_fb9a8
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fb9a8.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_fb9a8.dir/src.c.o -o cmTC_fb9a8
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ORA9Fp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "ConfigureChecks.cmake:37 (check_c_source_compiles)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test HAVE_ARC4RANDOM"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_ARC4RANDOM"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_5250e/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_5250e.dir/build.make CMakeFiles/cmTC_5250e.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf'
+        Building C object CMakeFiles/cmTC_5250e.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DHAVE_ARC4RANDOM  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_5250e.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf/src.c
+        Linking C executable cmTC_5250e
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5250e.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_5250e.dir/src.c.o -o cmTC_5250e
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-ixLGqf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckIncludeFiles.cmake:184 (try_compile)"
+      - "ConfigureChecks.cmake:51 (check_include_files)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for 4 include files stdlib.h, ..., float.h"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "STDC_HEADERS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_d27cc/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_d27cc.dir/build.make CMakeFiles/cmTC_d27cc.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC'
+        Building C object CMakeFiles/cmTC_d27cc.dir/STDC_HEADERS.c.o
+        /home/liiing/.local/toolchains/bin/gcc   -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_d27cc.dir/STDC_HEADERS.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC/STDC_HEADERS.c
+        Linking C executable cmTC_d27cc
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d27cc.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_d27cc.dir/STDC_HEADERS.c.o -o cmTC_d27cc
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-BqS6ZC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "ConfigureChecks.cmake:62 (check_c_source_compiles)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test HAVE_OFF_T"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_OFF_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_d7b84/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_d7b84.dir/build.make CMakeFiles/cmTC_d7b84.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC'
+        Building C object CMakeFiles/cmTC_d7b84.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DHAVE_OFF_T  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_d7b84.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC/src.c
+        Linking C executable cmTC_d7b84
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d7b84.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_d7b84.dir/src.c.o -o cmTC_d7b84
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-fjexIC'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "ConfigureChecks.cmake:76 (check_c_source_compiles)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test HAVE_GETENTROPY"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_GETENTROPY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_6dde8/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_6dde8.dir/build.make CMakeFiles/cmTC_6dde8.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN'
+        Building C object CMakeFiles/cmTC_6dde8.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DHAVE_GETENTROPY  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_6dde8.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN/src.c
+        Linking C executable cmTC_6dde8
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6dde8.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_6dde8.dir/src.c.o -o cmTC_6dde8
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-avzkFN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "ConfigureChecks.cmake:97 (check_c_source_compiles)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test HAVE_SYSCALL_GETRANDOM"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "HAVE_SYSCALL_GETRANDOM"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_f4a5b/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_f4a5b.dir/build.make CMakeFiles/cmTC_f4a5b.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU'
+        Building C object CMakeFiles/cmTC_f4a5b.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DHAVE_SYSCALL_GETRANDOM  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_f4a5b.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU/src.c
+        Linking C executable cmTC_f4a5b
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f4a5b.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_f4a5b.dir/src.c.o -o cmTC_f4a5b
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-CiKBTU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "ConfigureChecks.cmake:113 (check_c_compiler_flag)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test _FLAG_DETECTION_UNUSABLE"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "_FLAG_DETECTION_UNUSABLE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_560d7/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_560d7.dir/build.make CMakeFiles/cmTC_560d7.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8'
+        Building C object CMakeFiles/cmTC_560d7.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -D_FLAG_DETECTION_UNUSABLE  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99   -no-such-thing -o CMakeFiles/cmTC_560d7.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8/src.c
+        gcc: error: unrecognized command-line option '-no-such-thing'
+        gmake[1]: *** [CMakeFiles/cmTC_560d7.dir/build.make:81: CMakeFiles/cmTC_560d7.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-uv5Vf8'
+        gmake: *** [Makefile:134: cmTC_560d7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "ConfigureChecks.cmake:128 (check_c_compiler_flag)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test FLAG_NO_STRICT_ALIASING"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "FLAG_NO_STRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_3c95a/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_3c95a.dir/build.make CMakeFiles/cmTC_3c95a.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr'
+        Building C object CMakeFiles/cmTC_3c95a.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DFLAG_NO_STRICT_ALIASING  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99   -fno-strict-aliasing -o CMakeFiles/cmTC_3c95a.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr/src.c
+        Linking C executable cmTC_3c95a
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c95a.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_3c95a.dir/src.c.o -o cmTC_3c95a
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-j8i1xr'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "ConfigureChecks.cmake:129 (check_c_compiler_flag)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test FLAG_WIMPLICIT_FALLTHROUGH"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "FLAG_WIMPLICIT_FALLTHROUGH"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_71a59/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_71a59.dir/build.make CMakeFiles/cmTC_71a59.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA'
+        Building C object CMakeFiles/cmTC_71a59.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DFLAG_WIMPLICIT_FALLTHROUGH  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99   -Wimplicit-fallthrough -o CMakeFiles/cmTC_71a59.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA/src.c
+        Linking C executable cmTC_71a59
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71a59.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_71a59.dir/src.c.o -o cmTC_71a59
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-dnLHBA'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "ConfigureChecks.cmake:130 (check_c_compiler_flag)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Performing Test FLAG_VISIBILITY"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "FLAG_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_c499e/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_c499e.dir/build.make CMakeFiles/cmTC_c499e.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp'
+        Building C object CMakeFiles/cmTC_c499e.dir/src.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DFLAG_VISIBILITY  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99   -fvisibility=hidden -o CMakeFiles/cmTC_c499e.dir/src.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp/src.c
+        Linking C executable cmTC_c499e
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c499e.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_c499e.dir/src.c.o -o cmTC_c499e
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-Svv1Gp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/liiing/.local/toolchains/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "ConfigureChecks.cmake:133 (check_library_exists)"
+      - "CMakeLists.txt:293 (include)"
+    checks:
+      - "Looking for cos in m"
+    directories:
+      source: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK"
+      binary: "/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-fsanitize=address,undefined"
+    buildResult:
+      variable: "_EXPAT_LIBM_FOUND"
+      cached: true
+      stdout: |
+        Change Dir: '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK'
+        
+        Run Build Command(s): /home/liiing/.local/toolchains/bin/cmake -E env VERBOSE=1 /home/liiing/.local/toolchains/bin/gmake -f Makefile cmTC_9709e/fast
+        /home/liiing/.local/toolchains/bin/gmake  -f CMakeFiles/cmTC_9709e.dir/build.make CMakeFiles/cmTC_9709e.dir/build
+        gmake[1]: Entering directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK'
+        Building C object CMakeFiles/cmTC_9709e.dir/CheckFunctionExists.c.o
+        /home/liiing/.local/toolchains/bin/gcc -DCHECK_FUNCTION_EXISTS=cos  -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -std=c99 -o CMakeFiles/cmTC_9709e.dir/CheckFunctionExists.c.o -c /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK/CheckFunctionExists.c
+        <command-line>: warning: conflicting types for built-in function 'cos'; expected 'double(double)' [-Wbuiltin-declaration-mismatch]
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK/CheckFunctionExists.c:7:3: note: in expansion of macro 'CHECK_FUNCTION_EXISTS'
+            7 |   CHECK_FUNCTION_EXISTS(void);
+              |   ^~~~~~~~~~~~~~~~~~~~~
+        /home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK/CheckFunctionExists.c:1:1: note: 'cos' is declared in header '<math.h>'
+          +++ |+#include <math.h>
+            1 | #ifdef CHECK_FUNCTION_EXISTS
+        Linking C executable cmTC_9709e
+        /home/liiing/.local/toolchains/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9709e.dir/link.txt --verbose=1
+        /home/liiing/.local/toolchains/bin/gcc -fsanitize=address,undefined -fno-omit-frame-pointer -g -O1  -fsanitize=address,undefined  CMakeFiles/cmTC_9709e.dir/CheckFunctionExists.c.o -o cmTC_9709e  -lm
+        gmake[1]: Leaving directory '/home/liiing/feedback/uidreczz28emKi3fGrR/build-test/CMakeFiles/CMakeScratch/TryCompile-TmwReK'
+        
+      exitCode: 0
+...
