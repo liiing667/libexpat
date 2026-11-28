@@ -1148,6 +1148,59 @@ START_TEST(test_xmldecl_accepts_1_x_version) {
 }
 END_TEST
 
+/* Regression test for GH #967 in UTF-16LE: an empty or malformed version
+   pseudo-attribute must be rejected in wide-character encodings too, rather
+   than being accepted down a different code path than the UTF-8 checks. */
+static void
+append_utf16le(char *dst, int *length, const char *text) {
+  char *out = dst + *length;
+  for (; *text; text++) {
+    *out++ = *text;
+    *out++ = '\0';
+    *length += 2;
+  }
+}
+
+START_TEST(test_xmldecl_utf16le_version_validation) {
+  const char *const badVersions[] = {"", "2.0", "1."};
+  const char *const goodVersions[] = {"1.0", "1.1"};
+
+  for (size_t i = 0; i < sizeof(badVersions) / sizeof(badVersions[0]); i++) {
+    char doc[128];
+    int length = 0;
+    set_subtest("bad version='%s'", badVersions[i]);
+
+    append_utf16le(doc, &length, "<?xml version='");
+    append_utf16le(doc, &length, badVersions[i]);
+    append_utf16le(doc, &length, "'?><doc/>");
+
+    XML_Parser parser = XML_ParserCreate(XCS("UTF-16LE"));
+    assert_true(parser != NULL);
+    assert_true(XML_Parse_SINGLE_BYTES(parser, doc, length, XML_TRUE)
+                == XML_STATUS_ERROR);
+    assert_true(XML_GetErrorCode(parser) == XML_ERROR_XML_DECL);
+    XML_ParserFree(parser);
+  }
+
+  for (size_t i = 0; i < sizeof(goodVersions) / sizeof(goodVersions[0]);
+       i++) {
+    char doc[128];
+    int length = 0;
+    set_subtest("good version='%s'", goodVersions[i]);
+
+    append_utf16le(doc, &length, "<?xml version='");
+    append_utf16le(doc, &length, goodVersions[i]);
+    append_utf16le(doc, &length, "'?><doc/>");
+
+    XML_Parser parser = XML_ParserCreate(XCS("UTF-16LE"));
+    assert_true(parser != NULL);
+    assert_true(XML_Parse_SINGLE_BYTES(parser, doc, length, XML_TRUE)
+                == XML_STATUS_OK);
+    XML_ParserFree(parser);
+  }
+}
+END_TEST
+
 /* Regression test for SF bug #584832. */
 START_TEST(test_unknown_encoding_internal_entity) {
   const char *text = "<?xml version='1.0' encoding='unsupported-encoding'?>\n"
@@ -7631,6 +7684,7 @@ make_basic_test_case(Suite *s) {
   tcase_add_test(tc_basic, test_xmldecl_empty_version);
   tcase_add_test(tc_basic, test_xmldecl_wrong_version_number);
   tcase_add_test(tc_basic, test_xmldecl_accepts_1_x_version);
+  tcase_add_test(tc_basic, test_xmldecl_utf16le_version_validation);
   tcase_add_test__if_xml_ge(tc_basic, test_unknown_encoding_internal_entity);
   tcase_add_test(tc_basic, test_unrecognised_encoding_internal_entity);
   tcase_add_test__ifdef_xml_dtd(tc_basic, test_ext_entity_set_encoding);
